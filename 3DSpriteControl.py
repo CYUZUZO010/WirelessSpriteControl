@@ -66,7 +66,7 @@ def start_serial_reader(auto_pick=True):
         t.start()
         return True
     return False
-# ---------------- Ursina app ----------------
+
 def clamp01(v): return max(0.0, min(1.0, v))
 def normalized(val):
     # map 0..1023 -> -1..1 with center ~512
@@ -158,3 +158,4 @@ def late_update():
         status_text.text = "BT not connected - use WASD"
 
 app.run()
+
