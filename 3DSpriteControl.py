@@ -5,7 +5,7 @@ import serial.tools.list_ports
 import time
 from ursina import *
 from collections import deque
-# ---------------- Serial reading ----------------
+
 COM_PORT = None   # set to e.g. 'COM5' if you know it, else leave None to pick interactively
 BAUD = 9600
 # shared state
@@ -156,4 +156,5 @@ def late_update():
         status_text.text = f"BT Connected: {COM_PORT}  x={joy_state['x']} y={joy_state['y']} btn={joy_state['btn']}"
     else:
         status_text.text = "BT not connected - use WASD"
+
 app.run()
