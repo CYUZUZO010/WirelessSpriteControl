@@ -149,7 +149,7 @@ def update():
 def input(key):
     if key == 'escape':
         application.quit()
-# small HUD to show serial status
+
 status_text = Text(text='Connecting...', position=window.top_left + Vec2(0.12, -0.08), origin=(0,0))
 def late_update():
     if joy_state['connected']:
@@ -158,4 +158,5 @@ def late_update():
         status_text.text = "BT not connected - use WASD"
 
 app.run()
+
 
